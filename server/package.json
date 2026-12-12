@@ -7,7 +7,8 @@
     "start": "node index.js",
     "dev": "nodemon index.js",
     "db:init": "psql -U postgres -d sweety -f ../db/init.sql",
-    "test": "jest --runInBand"
+    "test": "jest --runInBand",
+    "seed": "node seed.js"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
