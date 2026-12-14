@@ -1,4 +1,4 @@
-# Sweety – Blood Glucose Tracker
+# Sweety - Blood Glucose Tracker
 
 Sweety is a full-stack blood glucose tracking application that allows users to record up to four glucose readings per day, manage their reading history, and view daily, month-to-date (MTD), and previous-month reports.
 
@@ -31,7 +31,7 @@ Developed as part of the **Kenpath Junior Full Stack Developer assignment**.
 ### Register
 ![Register](docs/screenshots/register.png)
 
-### Dashboard � readings, reports, and slot breakdown
+### Dashboard - readings, reports, and slot breakdown
 ![Dashboard](docs/screenshots/dashboard.png)
 
 
@@ -200,7 +200,7 @@ cd ..
 
 Start the backend and frontend in separate terminals.
 
-**Terminal 1 – Backend**
+**Terminal 1 - Backend**
 
 ```bash
 cd server
@@ -213,7 +213,7 @@ Backend URL:
 http://localhost:5000
 ```
 
-**Terminal 2 – Frontend**
+**Terminal 2 - Frontend**
 
 ```bash
 cd client
@@ -328,8 +328,8 @@ For example:
 
 | Selected Date | Previous-Month Range |
 |---|---|
-| 15 October 2026 | 1 September – 30 September 2026 |
-| 1 January 2026 | 1 December – 31 December 2025 |
+| 15 October 2026 | 1 September - 30 September 2026 |
+| 1 January 2026 | 1 December - 31 December 2025 |
 
 This approach handles month and year boundaries correctly.
 
@@ -354,7 +354,7 @@ The application also includes a validation check for the daily reading limit.
 
 **Implementation detail:** With exactly four valid slots and duplicate-slot validation checked first, a fifth reading using a new slot cannot normally reach the daily-limit validation branch. The limit message is retained as an additional validation safeguard.
 
-### 4. PUT Update Validation – Self-Exclusion
+### 4. PUT Update Validation - Self-Exclusion
 
 When updating an existing reading, the validator excludes the current reading from duplicate-slot and daily-limit checks.
 
@@ -416,43 +416,43 @@ The authentication tests include a user-isolation scenario in which one user mus
 
 ```text
 sweety-glucose-tracker/
-│
-├── db/
-│   └── init.sql
-│
-├── server/
-│   ├── index.js
-│   ├── db.js
-│   ├── validation.js
-│   ├── seed.js
-│   │
-│   ├── middleware/
-│   │   └── auth.js
-│   │
-│   ├── routes/
-│   │   ├── auth.js
-│   │   ├── readings.js
-│   │   └── reports.js
-│   │
-│   └── tests/
-│       ├── setup.js
-│       ├── auth.test.js
-│       ├── readings.test.js
-│       └── reports.test.js
-│
-├── client/
-│   └── src/
-│       ├── api.js
-│       ├── App.jsx
-│       ├── index.css
-│       │
-│       └── pages/
-│           ├── Login.jsx
-│           ├── Register.jsx
-│           └── Dashboard.jsx
-│
-├── .env.example
-└── README.md
+|
+|---- db/
+|   `-- init.sql
+|
+|---- server/
+|   |---- index.js
+|   |---- db.js
+|   |---- validation.js
+|   |---- seed.js
+|   |
+|   |---- middleware/
+|   |   `-- auth.js
+|   |
+|   |---- routes/
+|   |   |---- auth.js
+|   |   |---- readings.js
+|   |   `-- reports.js
+|   |
+|   `-- tests/
+|       |---- setup.js
+|       |---- auth.test.js
+|       |---- readings.test.js
+|       `-- reports.test.js
+|
+|---- client/
+|   `-- src/
+|       |---- api.js
+|       |---- App.jsx
+|       |---- index.css
+|       |
+|       `-- pages/
+|           |---- Login.jsx
+|           |---- Register.jsx
+|           `-- Dashboard.jsx
+|
+|---- .env.example
+`-- README.md
 ```
 
 ### Key Files
@@ -491,7 +491,7 @@ Potential enhancements for future versions include:
 
 **Developed for:** Kenpath Junior Full Stack Developer Assignment
 
-**Repository:** [Sweety – Blood Glucose Tracker](https://github.com/Harshavardhan3535/sweety-glucose-tracker)
+**Repository:** [Sweety - Blood Glucose Tracker](https://github.com/Harshavardhan3535/sweety-glucose-tracker)
 
 
 ## Demo
