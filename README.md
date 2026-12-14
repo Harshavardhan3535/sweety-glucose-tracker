@@ -26,10 +26,13 @@ Developed as part of the **Kenpath Junior Full Stack Developer assignment**.
 ## Screenshots
 
 ### Login
+![Login](docs/screenshots/login.png)
 
 ### Register
+![Register](docs/screenshots/register.png)
 
 ### Dashboard — readings, reports, and slot breakdown
+![Dashboard](docs/screenshots/dashboard.png)
 
 
 ## Features
