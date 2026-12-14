@@ -494,6 +494,3 @@ Potential enhancements for future versions include:
 **Repository:** [Sweety - Blood Glucose Tracker](https://github.com/Harshavardhan3535/sweety-glucose-tracker)
 
 
-## Demo
-
-Screen recording: [PASTE-YOUR-VIDEO-LINK-HERE]
