@@ -23,6 +23,15 @@ Developed as part of the **Kenpath Junior Full Stack Developer assignment**.
 
 ---
 
+## Screenshots
+
+### Login
+
+### Register
+
+### Dashboard — readings, reports, and slot breakdown
+
+
 ## Features
 
 ### Authentication
